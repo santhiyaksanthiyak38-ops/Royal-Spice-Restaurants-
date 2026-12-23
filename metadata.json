@@ -1,0 +1,6 @@
+{
+  "name": "Royal Spice",
+  "description": "Smart Restaurant Management & Online Food Ordering System featuring live order tracking, kitchen display, loyalty rewards, table reservations, event bookings, and full admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
